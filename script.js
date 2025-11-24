@@ -1,5 +1,5 @@
 let password = document.querySelector(".password");
-const regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@.#$!%*?&])[A-Za-z\d@.#$!%*?&]{8,}$/;
+const regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)  (?=.*[@.#$!%*?&])[A-Za-z\d@.#$!%*?&]{8,}$/;
 let information = document.querySelector(".verification");
 
 password.addEventListener('input', ()=>{
